@@ -1,0 +1,4 @@
+Welcome to the CodeRep wiki!
+
+Linux下安装Oracle
+http://www.cnblogs.com/zhangyongli2011/archive/2012/04/04/2431953.html
